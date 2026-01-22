@@ -7,9 +7,11 @@ import About from './components/About'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
 import Contact from './components/Contact'
+import Certificates from './components/Certificates'
 const App = () => {
   const navRef = useRef(null)
   const [mobileMenu, setMobileMenu]= useState(false)
+
    useEffect(()=>{
         const handleClick = (e) => {
           if(mobileMenu && navRef.current && !navRef.current.contains(e.target)){setMobileMenu(false)}
@@ -28,6 +30,7 @@ const App = () => {
 <Hero/>
 <About/>
 <Skills/>
+<Certificates />
 <Projects/>
 <Contact/>
 <Footer/></div>
