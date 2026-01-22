@@ -8,6 +8,7 @@ const NavBar = ({navRef,mobileMenu,setMobileMenu}) => {
    <ul className={mobileMenu? '' :'hide-mobile-menu' }>
     <li><Link to="about" smooth={true} offset={-60} duration={500}>About</Link></li>
     <li><Link to="skills" smooth={true} offset={-60} duration={500}>Skills</Link></li>
+    <li><Link to="certificates" smooth={true} offset={-60} duration={500}>Certificates</Link></li>
     <li><Link to="projects" smooth={true} offset={-60} duration={500}>Projects</Link></li>
     <li><Link to="contact" smooth={true} offset={-60} duration={500}>Contact</Link></li>
   </ul>

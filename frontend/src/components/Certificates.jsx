@@ -18,11 +18,11 @@ const Certificates = () => {
   return (
     
   
-  <section id="certicates" className="section">
+  <section id="certificates" className="section">
     <h2>Certificates</h2>
 
-    <div class="projects " >
-      {pdfs && pdfs.map((pdf)=>  <div class="project-card" key={pdf.id}>
+    <div className="projects " >
+      {pdfs && pdfs.map((pdf)=>  <div className="project-card" key={pdf.id}>
         <h2>{pdf.title}</h2>
 <button className='btn' onClick={()=>setViewPdf(pdf.id)}>Show Pdf</button>
       </div>
@@ -36,7 +36,7 @@ const Certificates = () => {
      { viewPdf &&<div className='pdf-overlay' onClick={()=>setViewPdf(null)} ><div className='pdf-container'onClick={(e)=>e.stopPropagation()}> <iframe
   src={pdfs.find((p)=>p.id === viewPdf).src}
  className='pdf-frame' title={pdfs.find((p)=>p.id === viewPdf).title}
-></iframe></div> </div>
+></iframe><button className='btn close-btn' onClick={()=>setViewPdf(null)}>Close</button > </div></div>
 }
   </section>
 

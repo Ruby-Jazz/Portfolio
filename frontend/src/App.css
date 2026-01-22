@@ -132,12 +132,30 @@ display: none;
   background: white;
   padding: 1rem;
   border-radius: 8px;
+  display: flex;
+  flex-direction: column;  /* stack iframe and button vertically */
+  align-items: center;     /* center the button horizontally */
+  gap: 1rem;               /* space between PDF and button */
 }
 
 .pdf-frame {
-  width: 600px;
-  height: 400px;
+  width: 100%;           /* full width of container */
+  max-width: 600px;      /* optional for tablets/desktops */
+  height: 70vh;          /* 70% of viewport height */
   border: none;
+}
+
+.close-btn {
+  padding: 0.5rem 1rem;
+
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 2rem;
+}
+
+.close-btn:hover {
+  background-color: #0056b3;
 }
 
 
